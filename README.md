@@ -62,8 +62,14 @@ This bot trades **BTC/USDT**, **ETH/USDT**, and **XRP/USDT** using a sophisticat
 - Python 3.9+
 - requests library
 
-```bash
+**Windows:**
+```powershell
 pip install requests
+```
+
+**Linux/macOS:**
+```bash
+pip3 install requests
 ```
 
 ### Mobile (Pydroid3)
@@ -75,8 +81,14 @@ pip install requests
 ## Usage
 
 ### Basic Run
-```bash
+**Windows:**
+```powershell
 python tri_martingale_bot.py
+```
+
+**Linux/macOS:**
+```bash
+python3 tri_martingale_bot.py
 ```
 
 The bot will:
